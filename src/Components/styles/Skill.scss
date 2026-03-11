@@ -1,0 +1,146 @@
+.skills-main {
+  min-height: 100vh;
+  padding: 80px 10%;
+  background: linear-gradient(135deg, #f8f9ff, #eef1ff);
+
+  .skills-title {
+    text-align: center;
+    margin-bottom: 60px;
+
+    h1 {
+      font-size: 2.8rem;
+      font-weight: 700;
+      background: linear-gradient(90deg, #6c63ff, #9f94ff);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+    }
+  }
+
+  .skills {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+    gap: 40px;
+
+    .technical-skills,
+    .non-technical-skills {
+      padding: 40px;
+      border-radius: 20px;
+
+      // Glass effect
+      background: rgba(255, 255, 255, 0.25);
+      backdrop-filter: blur(15px);
+      -webkit-backdrop-filter: blur(15px);
+      border: 1px solid rgba(255, 255, 255, 0.3);
+      box-shadow: 0 8px 32px rgba(0, 0, 0, 0.1);
+
+      transition: all 0.3s ease;
+      animation: fadeUp 1s ease forwards;
+
+      &:hover {
+        transform: translateY(-8px);
+        box-shadow: 0 12px 40px rgba(0, 0, 0, 0.15);
+      }
+
+      .title {
+        margin-bottom: 25px;
+
+        h2 {
+          font-size: 1.6rem;
+          color: #6c63ff;
+        }
+      }
+
+      .heading {
+        margin-bottom: 20px;
+
+        h3 {
+          font-size: 1.1rem;
+          margin-bottom: 10px;
+          color: #333;
+        }
+
+        ul {
+          list-style: none;
+          padding: 0;
+          display: flex;
+          flex-wrap: wrap;
+          gap: 10px;
+
+          .list-name {
+            padding: 8px 15px;
+            border-radius: 20px;
+            font-size: 0.9rem;
+            background: rgba(108, 99, 255, 0.1);
+            color: #6c63ff;
+            transition: 0.3s ease;
+
+            &:hover {
+              background: #6c63ff;
+              color: #fff;
+              transform: scale(1.05);
+            }
+          }
+        }
+      }
+    }
+  }
+}
+
+/* 🌙 Dark Mode */
+
+body.dark {
+  .skills-main {
+    background: linear-gradient(135deg, #0f0f1a, #1a1a2e);
+
+    .technical-skills,
+    .non-technical-skills {
+      background: rgba(255, 255, 255, 0.08);
+      border: 1px solid rgba(255, 255, 255, 0.15);
+
+      .heading {
+        h3 {
+          color: #e0e0e0;
+        }
+
+        ul {
+          .list-name {
+            background: rgba(159, 148, 255, 0.15);
+            color: #d6d2f7;
+
+            &:hover {
+              background: #9f94ff;
+              color: #000;
+            }
+          }
+        }
+      }
+
+    }
+  }
+}
+
+/* ✨ Animation */
+
+@keyframes fadeUp {
+  from {
+    opacity: 0;
+    transform: translateY(40px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* 📱 Responsive */
+
+@media (max-width: 768px) {
+  .skills-main {
+    padding: 60px 20px;
+
+    .skills-title h1 {
+      font-size: 2rem;
+    }
+  }
+}

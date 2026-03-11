@@ -1,0 +1,39 @@
+.contact-main {
+  background-color: rgb(196, 255, 227);
+  padding: 30px 0 0 0;
+}
+.contact-main .contact-title {
+  text-align: center;
+  color: rgb(245, 29, 9);
+}
+.contact-main .contact-items {
+  margin: 20px 200px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+}
+.contact-main .contact-item {
+  font-size: 18px;
+  color: rgb(245, 29, 9);
+  position: relative;
+  margin: 20px 0;
+}
+.contact-main .contact-icon {
+  font-size: 30px;
+  position: absolute;
+  left: -35px;
+  top: -2px;
+}
+.contact-main .footer {
+  background-color: aliceblue;
+  padding: 20px 40px;
+  position: relative;
+}
+.contact-main .footer h3 {
+  text-align: center;
+}
+.contact-main .footer .copyright-icon {
+  position: relative;
+  top: 6px;
+}/*# sourceMappingURL=Contact.css.map */

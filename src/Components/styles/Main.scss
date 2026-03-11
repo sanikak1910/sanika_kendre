@@ -1,0 +1,130 @@
+.main-container {
+  min-height: 100vh;
+  display: flex;
+  justify-content: left;
+  align-items: center;
+  padding: 0 10%;
+  position: relative;
+  // background-color: red;
+  background: linear-gradient(
+    135deg,
+    #f8f9ff,
+    #eef1ff
+  );
+
+  .main-content {
+    animation: fadeSlideUp 1s ease forwards;
+
+    h1 {
+      margin: 0;
+      font-weight: 700;
+      letter-spacing: 1px;
+    }
+
+    h1:first-child {
+      font-size: 2rem;
+      color: #6c63ff;
+      margin-bottom: 10px;
+      animation: fadeSlideUp 1s ease forwards;
+    }
+
+    h1:last-child {
+      font-size: 7rem;
+      background: linear-gradient(90deg, #6c63ff, #9f94ff);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      animation: fadeSlideUp 1.2s ease forwards;
+    }
+  }
+
+  .social-media-icons {
+    position: absolute;
+    bottom: 100px;
+    left: 10%;
+
+    .icons {
+      display: flex;
+      gap: 30px;
+      
+      svg {
+        font-size: 45px;
+        cursor: pointer;
+        color: #6c63ff;
+        border: 2px solid #9f94ff;
+        border-radius: 50%;
+        padding:5px;
+        transition: all 0.3s ease;
+
+        &:hover {
+          transform: translateY(-6px) scale(1.1);
+          color: #6c63ff;
+        }
+      }
+    }
+  }
+}
+
+/* ========================== */
+/* 🌙 Dark Mode Support */
+/* ========================== */
+
+body.dark {
+  .main-container {
+    background: linear-gradient(135deg, #0f0f1a, #1a1a2e);
+
+    .main-content {
+      h1:first-child {
+        color: #9f94ff;
+      }
+    }
+
+    .social-media-icons {
+      svg {
+        color: var(--text-color);
+        background-color:#9f94ff;
+
+        &:hover {
+          color: #9f94ff;
+        }
+      }
+    }
+  }
+}
+
+/* ========================== */
+/* ✨ Animations */
+/* ========================== */
+
+@keyframes fadeSlideUp {
+  from {
+    opacity: 0;
+    transform: translateY(40px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* ========================== */
+/* 📱 Responsive */
+/* ========================== */
+
+@media (max-width: 768px) {
+  .main-container {
+    // text-align: center;
+
+    .main-content {
+      h1:last-child {
+        font-size: 6rem;
+      }
+    }
+
+    .social-media-icons {
+      // position: static;
+      // margin-top: 40px;
+      // display: flex;
+      // justify-content: center;
+    }
+  }
+}

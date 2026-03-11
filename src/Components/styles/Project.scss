@@ -1,0 +1,135 @@
+.projects-main {
+  min-height: 100vh;
+  padding: 80px 10%;
+  background: linear-gradient(135deg, #f4f6ff, #eef1ff);
+
+  .projects-title {
+    text-align: center;
+    margin-bottom: 60px;
+
+    h1 {
+      font-size: 2.8rem;
+      font-weight: 700;
+      background: linear-gradient(90deg, #6c63ff, #9f94ff);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+    }
+  }
+
+  .projects-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+    gap: 40px;
+  }
+
+  .project-card {
+    padding: 30px;
+    border-radius: 20px;
+
+    background: rgba(255, 255, 255, 0.25);
+    backdrop-filter: blur(15px);
+    -webkit-backdrop-filter: blur(15px);
+    border: 1px solid rgba(255, 255, 255, 0.3);
+
+    box-shadow: 0 8px 32px rgba(0, 0, 0, 0.1);
+    transition: all 0.3s ease;
+    animation: fadeUp 1s ease forwards;
+
+    &:hover {
+      transform: translateY(-10px);
+      box-shadow: 0 12px 40px rgba(0, 0, 0, 0.2);
+    }
+
+    h2 {
+      font-size: 1.3rem;
+      margin-bottom: 15px;
+      color: #6c63ff;
+    }
+
+    p {
+      font-size: 0.95rem;
+      line-height: 1.6;
+      color: #444;
+      margin-bottom: 20px;
+    }
+
+    .tech-stack {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-bottom: 20px;
+
+      span {
+        padding: 6px 12px;
+        border-radius: 15px;
+        font-size: 0.8rem;
+        background: rgba(108, 99, 255, 0.1);
+        color: #6c63ff;
+      }
+    }
+
+    .project-links {
+      display: flex;
+      gap: 15px;
+
+      a {
+        display: flex;
+        align-items: center;
+        gap: 5px;
+        text-decoration: none;
+        font-size: 0.9rem;
+        color: #333;
+        transition: 0.3s ease;
+
+        &:hover {
+          color: #6c63ff;
+          transform: translateX(3px);
+        }
+      }
+    }
+  }
+}
+
+/* 🌙 Dark Mode */
+
+body.dark {
+  .projects-main {
+    background: linear-gradient(135deg, #0f0f1a, #1a1a2e);
+
+    .project-card {
+      background: rgba(255, 255, 255, 0.08);
+      border: 1px solid rgba(255, 255, 255, 0.15);
+
+      p {
+        color: #ddd;
+      }
+
+      .tech-stack span {
+        color: #d6d2f7;
+
+      }
+
+      .project-links a {
+        color: #ccc;
+
+        &:hover {
+          color: #9f94ff;
+        }
+      }
+    }
+  }
+}
+
+/* ✨ Animation */
+
+@keyframes fadeUp {
+  from {
+    opacity: 0;
+    transform: translateY(40px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}

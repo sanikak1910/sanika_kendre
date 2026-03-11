@@ -1,0 +1,33 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,400..700;1,400..700&family=PT+Sans:ital,wght@0,400;0,700;1,400;1,700&family=Playfair+Display+SC:ital,wght@0,400;0,700;0,900;1,400;1,700;1,900&display=swap');
+*{
+    margin:0;
+    padding:0;
+    box-sizing: border-box;
+
+}
+:root{
+    --gold-color:#dac5a7;
+    --playfair:"Playfair Display SC", serif;
+    --pt-sans: "PT Sans", sans-serif;
+}
+// App.scss
+:root {
+  --header-bg: #ffffff;
+  --text-color: #151515;
+  --bg-color: #f2f2f2;
+  --dark-text-color: #ccc;
+}
+
+[data-theme='dark'] {
+  --header-bg: #121212;
+  --text-color: #ffffff;
+  --bg-color: #1e1e1e;
+}
+
+body {
+  margin: 0;
+  font-family: 'Segoe UI', sans-serif;
+  background-color: var(--bg-color);
+  transition: background 0.4s ease, color 0.4s ease;
+}
